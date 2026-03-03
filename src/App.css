@@ -33,3 +33,48 @@ body {
   margin-top: 0.5rem;
   color: #5b5348;
 }
+
+/* form layout reused from register page */
+.login-form {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.login-form label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #28211a;
+}
+
+.login-form input {
+  height: 2.8rem;
+  border-radius: 10px;
+  border: 1px solid #d7c9bb;
+  padding: 0 0.85rem;
+  font-size: 0.96rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #b9813d;
+  box-shadow: 0 0 0 3px rgba(185, 129, 61, 0.2);
+}
+
+.login-form button {
+  margin-top: 0.8rem;
+  height: 3rem;
+  border: 0;
+  border-radius: 12px;
+  background: #b2631f;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.login-form button:hover {
+  background: #8f4f19;
+  transform: translateY(-1px);
+}
